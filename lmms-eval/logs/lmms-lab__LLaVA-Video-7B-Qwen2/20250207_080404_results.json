@@ -1,0 +1,101 @@
+{
+  "results": {
+    "nextqa_mc_test": {
+      "alias": "nextqa_mc_test",
+      "exact_match,none": 0.7991592713685194,
+      "exact_match_stderr,none": 0.004329418745847664
+    }
+  },
+  "group_subtasks": {
+    "nextqa_mc_test": []
+  },
+  "configs": {
+    "nextqa_mc_test": {
+      "task": "nextqa_mc_test",
+      "dataset_path": "lmms-lab/NExTQA",
+      "dataset_name": "MC",
+      "dataset_kwargs": {
+        "token": true
+      },
+      "test_split": "test",
+      "full_docs": false,
+      "process_results_use_image": false,
+      "doc_to_visual": "<function nextqa_doc_to_visual at 0x7fb762b9a560>",
+      "doc_to_text": "<function nextqa_doc_to_text_mc at 0x7fb762bc3c70>",
+      "doc_to_target": "<function nextqa_doc_to_target at 0x7fb762a60820>",
+      "process_results": "<function nextqa_mc_process_results at 0x7fb762a611b0>",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "until": [
+          "\n\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": "0.0.1",
+        "load_package": true
+      }
+    }
+  },
+  "versions": {
+    "nextqa_mc_test": "0.0.1"
+  },
+  "n-shot": {
+    "nextqa_mc_test": 0
+  },
+  "higher_is_better": {
+    "nextqa_mc_test": {
+      "exact_match": true
+    }
+  },
+  "n-samples": {
+    "nextqa_mc_test": {
+      "original": 8564,
+      "effective": 8564
+    }
+  },
+  "config": {
+    "model": "llava_vid",
+    "model_args": "pretrained=lmms-lab/LLaVA-Video-7B-Qwen2,conv_template=qwen_1_5,max_frames_num=32,mm_spatial_pool_mode=average",
+    "batch_size": "1",
+    "batch_sizes": [],
+    "device": null,
+    "use_cache": null,
+    "limit": null,
+    "bootstrap_iters": 100000,
+    "gen_kwargs": "",
+    "random_seed": 0,
+    "numpy_seed": 1234,
+    "torch_seed": 1234,
+    "fewshot_seed": 1234
+  },
+  "git_hash": "f514ef1",
+  "date": "20250207_080404",
+  "task_hashes": {
+    "nextqa_mc_test": "7d2a0334dd0a2f89f1f83789ea41375f43bb5a5c6ccce8de3a2ba16626c448ea"
+  },
+  "model_source": "llava_vid",
+  "model_name": "lmms-lab/LLaVA-Video-7B-Qwen2",
+  "model_name_sanitized": "lmms-lab__LLaVA-Video-7B-Qwen2",
+  "system_instruction": null,
+  "system_instruction_sha": null,
+  "fewshot_as_multiturn": false,
+  "chat_template": null,
+  "chat_template_sha": null,
+  "start_time": 3652257.797366632,
+  "end_time": 3654923.604378705,
+  "total_evaluation_time_seconds": "2665.8070120727643"
+}
